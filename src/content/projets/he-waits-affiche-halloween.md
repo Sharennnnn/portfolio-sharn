@@ -13,7 +13,7 @@ couverture_alt: Dans une lumière rouge, une silhouette à cornes attend dans un
 couverture_alt_en: In red light, a horned figure waits in a bus shelter, next to the words Don’t Get On scratched into the wall, below the title He Waits.
 survol: /images/projets/titi-hallocostev6.webp
 galerie:
-  - /images/projets/titi-hallocostev6.webp
+  - /images/projets/d56b24ae-1c90-4677-a794-ae149f06ff66.webp
 video: ''
 contrainte: Affiche d’horreur réalisée pour Halloween à partir d’une photo prise sur le vif dans un abribus.
 contrainte_en: Horror poster made for Halloween from a candid photo taken in a bus shelter.
