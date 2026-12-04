@@ -1,5 +1,5 @@
 ---
-ordre: 9
+ordre: 11
 titre: Le Chant des sirènes — Orelsan
 titre_en: Le Chant des sirènes — Orelsan
 annee: 2026

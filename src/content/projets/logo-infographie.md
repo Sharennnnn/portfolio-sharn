@@ -1,5 +1,5 @@
 ---
-ordre: 11
+ordre: 13
 titre: Logo Infographie
 titre_en: Graphic design class logo
 annee: 2026
