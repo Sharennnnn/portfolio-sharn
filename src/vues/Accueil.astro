@@ -443,6 +443,10 @@ const premier = groupes[0]?.projets[0];
     .colonne + .colonne { display: none; }
     .piste { flex-direction: row; width: max-content; padding: 0 0.75rem 0 0; gap: 0.75rem; animation-name: defile-x; animation-duration: 70s; }
     .piste a { width: min(58vw, 16rem); }
+    /* Avec JavaScript, la bande se fait glisser au doigt (voir mur-tactile.js) : défilement natif, sans barre. */
+    .colonne.tactile { overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
+    .colonne.tactile::-webkit-scrollbar { display: none; }
+    .tactile .piste { animation: none; }
   }
 
   /* Le hero s'efface en montant, le mur glisse moins vite : on quitte l'affiche pour entrer dans la page. */
@@ -730,6 +734,7 @@ const premier = groupes[0]?.projets[0];
 
 <script>
   import { lancerFumee } from '../scripts/fumee.js';
+  import { lancerMurTactile } from '../scripts/mur-tactile.js';
   const pauseFumee = lancerFumee(document.querySelector('.fumee'));
 
   // Pause / lecture de tout ce qui bouge dans le hero. Le libellé change, donc pas d'aria-pressed (motif APG).
@@ -760,6 +765,11 @@ const premier = groupes[0]?.projets[0];
   // Le mur d'affiches s'arrête quand il sort de l'écran : aucun calcul pour un décor invisible.
   const mur = document.querySelector('.mur');
   if (mur) new IntersectionObserver(([e]) => mur.classList.toggle('hors-champ', !e.isIntersecting)).observe(mur);
+  if (mur && matchMedia('(max-width: 48rem)').matches) {
+    lancerMurTactile(mur.querySelector('.colonne'), {
+      arrete: () => mur.classList.contains('hors-champ') || !!scene?.classList.contains('en-pause'),
+    });
+  }
 
   // Compteur de la sélection : l'affiche survolée ou atteinte au clavier, sinon la première
   // (dans l'ordre) qui traverse le milieu de l'écran. Aucun écouteur de scroll.
