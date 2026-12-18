@@ -1,5 +1,5 @@
 ---
-ordre: 2
+ordre: 1
 titre: Aucune Attache
 titre_en: Aucune Attache
 annee: 2026
@@ -43,5 +43,3 @@ phare: true
 
 - Artistes : Seven x La B @zugtoseven
 - Photo : @visionbynathan
-
-Retouching: Camera Raw, masks, compositing, smoke, textures, colour grading.

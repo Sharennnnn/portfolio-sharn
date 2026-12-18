@@ -1,18 +1,18 @@
 hero:
-  eyebrow: Infographiste · Namur, Belgique
-  eyebrow_en: Graphic designer · Namur, Belgium
-  titre1: Affiches, identités
-  titre1_en: Posters, identities
+  eyebrow: Graphiste affichiste · Namur, Belgique
+  eyebrow_en: Poster designer · Namur, Belgium
+  titre1: Affiches, covers
+  titre1_en: Posters, covers
   titre2: et images
   titre2_en: and images
   titre3: qui tiennent.
   titre3_en: that hold up.
-  chapeau: Je conçois des affiches, des identités visuelles, des animations et des mises en page, en commande, en cours ou en projet libre. Chaque pièce doit tenir à l'écran comme sur papier.
-  chapeau_en: I design posters, visual identities, animations and layouts, for clients, for school or as personal projects. Every piece has to work on screen as well as on paper.
+  chapeau: Je conçois des affiches pour le cinéma, la musique et les événements, fixes ou animées, avec leurs formats pour les réseaux. Je fais aussi des covers, des identités visuelles et des mises en page. Chaque pièce doit tenir à l'écran comme sur papier.
+  chapeau_en: I design posters for film, music and events, still or animated, with their formats for social media. I also make cover art, visual identities and layouts. Every piece has to work on screen as well as on paper.
   cta_titre: Un projet en tête ?
   cta_titre_en: Got a project?
-  cta_texte: Je prends des commandes en identité visuelle, affiche et motion.
-  cta_texte_en: Available for visual identity, poster and motion commissions.
+  cta_texte: Je prends des commandes d'affiches, d'affiches animées et de covers.
+  cta_texte_en: Available for posters, animated posters and cover art.
   cta_bouton: Me contacter
   cta_bouton_en: Get in touch
 banniere:
@@ -35,22 +35,28 @@ sections:
 services:
   - titre: Affiche
     titre_en: Posters
-    texte: Affiches de films, de séries, d'albums ou d'événements, du concept au fichier prêt à imprimer, avec les formats pour les réseaux.
-    texte_en: Posters for films, series, albums or events, from concept to print-ready file, with formats for social media.
-    etiquettes: Cinéma, Musique, Événement
-    etiquettes_en: Film, Music, Events
+    texte: Affiches de films, de courts métrages, de festivals, d'albums ou d'événements. Du concept au fichier prêt à imprimer, avec les formats pour les réseaux et le streaming.
+    texte_en: Posters for films, short films, festivals, albums or events. From concept to print-ready file, with formats for social media and streaming.
+    etiquettes: Cinéma, Festival, Musique, Événement
+    etiquettes_en: Film, Festival, Music, Events
+  - titre: Affiche animée
+    titre_en: Animated poster
+    texte: Une affiche qui bouge en quelques secondes, pour les Reels, les stories et les écrans. Réalisée dans After Effects, à partir d'une affiche existante ou en même temps qu'elle.
+    texte_en: A poster that moves for a few seconds, for Reels, stories and screens. Made in After Effects, from an existing poster or alongside it.
+    etiquettes: Reels, Stories, Boucle
+    etiquettes_en: Reels, Stories, Loop
+  - titre: Cover et kit de sortie
+    titre_en: Cover art and release kit
+    texte: Cover de single, d'EP ou d'album, avec les visuels qui accompagnent la sortie, comme l'affiche, les stories ou une version animée.
+    texte_en: Cover art for singles, EPs or albums, with the visuals that go with the release, such as the poster, stories or an animated version.
+    etiquettes: Single, EP, Album
+    etiquettes_en: Single, EP, Album
   - titre: Identité visuelle
     titre_en: Visual identity
     texte: Logo, couleurs et typographies, réunis dans une charte graphique complète, pour qu'une marque se reconnaisse sur chaque support.
     texte_en: Logo, colours and typefaces, gathered in complete brand guidelines, so a brand is recognised on every medium.
     etiquettes: Logo, Charte, Déclinaisons
     etiquettes_en: Logo, Guidelines, Applications
-  - titre: Motion
-    titre_en: Motion
-    texte: Affiches animées et courtes animations pour les réseaux, réalisées dans After Effects.
-    texte_en: Animated posters and short animations for social media, made in After Effects.
-    etiquettes: Animation cinétique, Réseaux sociaux, Opening title
-    etiquettes_en: Kinetic animation, Social media, Opening title
   - titre: Mise en page
     titre_en: Layout
     texte: Portfolios, manuscrits et documents imprimés, avec une grille et une typographie qui facilitent la lecture.
@@ -97,11 +103,11 @@ rubriques:
 apropos:
   photo: /images/projets/img_1100.webp
   bio:
-    - Je m'appelle Charlie et je travaille sous le nom de Shar'N. Je suis étudiant en techniques graphiques, orientation techniques infographiques, à la Haute École Albert Jacquard de Namur, et je conçois des affiches, des identités visuelles avec leur charte graphique, des animations et des mises en page, en commande, en cours ou en projet libre.
+    - Je m'appelle Charlie et je travaille sous le nom de Shar'N. Je suis étudiant en infographie à la Haute École Albert Jacquard de Namur, et je conçois surtout des affiches, pour le cinéma, la musique et les événements, fixes ou animées.
     - "Mon travail mêle plusieurs pratiques qui se nourrissent l'une l'autre : l'affiche et la mise en page, où la typographie porte l'image ; le montage photoréaliste, où la difficulté est de rendre la fabrication invisible ; l'identité visuelle et l'animation, où une même idée doit se reconnaître sur chaque support et tenir en mouvement."
     - À terme, je vise la conception d'affiches de cinéma. En attendant, chaque commande est une occasion de tester ce qui tient hors de l'écran de travail.
   bio_en:
-    - My name is Charlie, and I work under the name Shar'N. I study graphic techniques, specialising in digital graphics, at the Haute École Albert Jacquard in Namur, and I design posters, visual identities with their brand guidelines, animations and layouts, for clients, for school or as personal projects.
+    - My name is Charlie, and I work under the name Shar'N. I study digital graphics at the Haute École Albert Jacquard in Namur, and I mainly design posters, for film, music and events, still or animated.
     - 'My work brings together practices that feed each other: posters and layout, where type carries the image; photorealistic compositing, where the difficulty is making the construction invisible; visual identity and animation, where one idea has to be recognisable on every medium and hold up in motion.'
     - My long-term goal is to design film posters. In the meantime, every commission is a chance to test what holds up beyond the screen.
   parcours:

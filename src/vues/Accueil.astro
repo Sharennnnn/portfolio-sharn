@@ -211,7 +211,7 @@ const premier = groupes[0]?.projets[0];
             ))}
             <li class="tuile-tout reveal reveal--carte">
               <a href={route(langue, 'projets')}>
-                <span class="tuile-nombre">{deuxChiffres(tous.length)}</span>
+                <span class="tuile-nombre" aria-hidden="true">{deuxChiffres(tous.length)}</span>
                 <span class="tuile-texte">{t('accueil.nombre').replace('{n}', String(tous.length))} <span aria-hidden="true">&rarr;</span></span>
               </a>
             </li>

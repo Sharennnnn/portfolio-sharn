@@ -1,5 +1,5 @@
 ---
-ordre: 26
+ordre: 6
 titre: SE7EN
 titre_en: SE7EN
 annee: 2025
