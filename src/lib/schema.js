@@ -14,13 +14,13 @@ export function personne(reglages, metier, site) {
 }
 
 // Nom du site pour Google (« site name ») : sans cela, Google affiche le nom de l'hébergeur.
-// Le nom préféré est le nom complet ; le pseudo et l'adresse du site sont les solutions de repli.
+// Le nom préféré est Shar'N, comme og:site_name et la fin des titres : des signaux qui concordent.
 export function siteWeb(site) {
   const url = new URL('/', site);
   return {
     '@type': 'WebSite',
-    name: 'Charlie Renneson',
-    alternateName: ["Shar'N", url.hostname],
+    name: "Shar'N",
+    alternateName: ['Charlie Renneson', url.hostname],
     url: url.href,
   };
 }
